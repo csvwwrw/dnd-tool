@@ -1,0 +1,171 @@
+ROW/COLUMN DATA
+Raw Data: n_rows=208; n_columns=23
+Processed Data: n_rows=208; n_columns=14; predictors=13; target=class_2
+Row alignment (same row count): True
+
+RAW SCHEMA
+      variable   dtype  n_missing  missing_%  n_unique
+   type_sensor  object         37  17.788462         3
+     type_core  object          0   0.000000         2
+  type_analyte  object          0   0.000000         3
+        temp_C   int64          0   0.000000         2
+ incube_time_H float64          0   0.000000         9
+         Na_mM   int64          0   0.000000         2
+         Mg_mM   int64          0   0.000000         2
+    analyte_nM   int64          0   0.000000         2
+     sensor_nM   int64          0   0.000000         2
+      f_sub_nM   int64          0   0.000000         1
+     whole_seq  object          0   0.000000        46
+  1arm_mod_seq  object         37  17.788462        32
+       1arm_nM   int64          0   0.000000         3
+  2arm_mod_seq  object          0   0.000000        79
+       2arm_nM   int64          0   0.000000         4
+  3arm_mod_seq  object         96  46.153846        55
+       3arm_nM float64         96  46.153846         3
+4_1arm_mod_seq  object        171  82.211538        33
+       4arm_nM float64        171  82.211538         2
+      ctrl_neg float64          0   0.000000       180
+      ctrl_pos float64          0   0.000000       197
+   results_ref  object          3   1.442308         7
+    sensor_ref  object          0   0.000000        57
+Duplicate rows: 0 (0.00%)
+Missingness patterns (all columns; n >= 1):
+      pattern_1=missing  n   percent
+00000000000000011110000 96 46.153846
+00000000000000000110000 75 36.057692
+10000000000100000000000 34 16.346154
+10000000000100000000010  3  1.442308
+
+RAW NUMERIC VARIABLES
+     variable  n_nonmissing  n_missing       mean          sd    min    q25  median      q75     max      IQR  Tukey_outliers  n_unique
+       temp_C           208          0  38.230769   16.020054  23.00  23.00  23.000  55.0000   55.00  32.0000              NA         2
+incube_time_H           208          0   0.943365    0.535092   0.16   0.66   1.000   1.0000    3.00   0.3400              NA         9
+        Na_mM           208          0 199.567308    3.585436 170.00 200.00 200.000 200.0000  200.00   0.0000              NA         2
+        Mg_mM           208          0 173.317308   57.500727  50.00 200.00 200.000 200.0000  200.00   0.0000              NA         2
+   analyte_nM           208          0   8.961538    2.882307   1.00  10.00  10.000  10.0000   10.00   0.0000              NA         2
+    sensor_nM           208          0  32.115385   45.208547  20.00  20.00  20.000  20.0000  200.00   0.0000              NA         2
+     f_sub_nM           208          0 200.000000    0.000000 200.00 200.00 200.000 200.0000  200.00   0.0000              NA         1
+      1arm_nM           208          0  32.692308   45.177712  20.00  20.00  20.000  20.0000  200.00   0.0000              NA         3
+      2arm_nM           208          0  32.644231   45.196601  10.00  20.00  20.000  20.0000  200.00   0.0000              NA         4
+      3arm_nM           112         96  29.642857   40.712762  20.00  20.00  20.000  20.0000  200.00   0.0000              NA         2
+      4arm_nM            37        171  20.000000    0.000000  20.00  20.00  20.000  20.0000   20.00   0.0000              NA         1
+     ctrl_neg           208          0 437.890721  568.341266  20.70 254.90 338.835 405.7475 3760.33 150.8475            18.0       180
+     ctrl_pos           208          0 780.141106 1256.885156  24.00 287.83 407.835 574.4175 8748.00 286.5875            31.0       197
+
+PROCESSED SCHEMA
+         variable   dtype  n_missing  missing_%  n_unique
+           temp_C   int64          0   0.000000         2
+        whole_seq float64          0   0.000000        53
+     1arm_mod_seq float64         37  17.788462        18
+     2arm_mod_seq float64          0   0.000000        48
+     3arm_mod_seq float64         96  46.153846        45
+   4_1arm_mod_seq float64        171  82.211538        28
+    sensor_Binary    bool          0   0.000000         2
+       sensor_DNM    bool          0   0.000000         2
+     core_DNAzyme    bool          0   0.000000         2
+core_G-quadruplex    bool          0   0.000000         2
+ analyte_amplicon    bool          0   0.000000         2
+    analyte_dsDNA    bool          0   0.000000         2
+    analyte_ssDNA    bool          0   0.000000         2
+          class_2   int64          0   0.000000         2
+Duplicate rows: 98 (47.12%)
+Missingness patterns (all columns; n >= 1):
+pattern_1=missing  n   percent
+   00001100000000 96 46.153846
+   00000100000000 75 36.057692
+   00100000000000 37 17.788462
+
+PROCESSED NUMERIC VARIABLES
+      variable  n_nonmissing  n_missing      mean        sd   min   q25  median  q75  max  IQR  Tukey_outliers  n_unique
+        temp_C           208          0 38.230769 16.020054  23.0  23.0    23.0 55.0 55.0 32.0              NA         2
+     whole_seq           207          1 -8.685507  7.816368 -26.8 -14.5    -9.3 -1.3  1.1 13.2             0.0        52
+  1arm_mod_seq           171         37 -2.250877  2.719156  -7.0  -4.2    -1.2  0.2  0.2  4.4             0.0        17
+  2arm_mod_seq           208          0 -2.932692  3.883682 -11.8  -5.0    -1.2  0.2  1.7  5.2             0.0        48
+  3arm_mod_seq           112         96 -3.297321  3.548314 -12.3  -5.0    -2.3  0.0  1.2  5.0             0.0        44
+4_1arm_mod_seq            37        171 -5.024324  4.057052 -14.8  -6.7    -3.6 -2.4  0.7  4.3             3.0        27
+
+RAW SEQUENCE QUALITY
+sequence_variable  n_nonmissing  n_unique  duplicate_nonmissing  invalid_ACGT  length_min  length_median  length_mean  length_max
+        whole_seq           208        46                   162             0          67           95.0    95.250000         122
+     1arm_mod_seq           171        31                   140             0          34           40.0    41.502924          70
+     2arm_mod_seq           208        79                   129             3          26           43.0    49.250000          83
+     3arm_mod_seq           112        54                    58             0          46           58.0    58.428571          74
+   4_1arm_mod_seq            37        32                     5             0          63           73.0    73.756757          84
+
+CLASS DISTRIBUTION
+ class_2   n  percent
+       0 143    68.75
+       1  65    31.25
+
+PROCESSED BINARY/DESIGN PREDICTORS
+         variable level   n   percent
+    sensor_Binary False 112 53.846154
+    sensor_Binary  True  96 46.153846
+       sensor_DNM False 133 63.942308
+       sensor_DNM  True  75 36.057692
+     core_DNAzyme  True 171 82.211538
+     core_DNAzyme False  37 17.788462
+core_G-quadruplex False 171 82.211538
+core_G-quadruplex  True  37 17.788462
+ analyte_amplicon False 189 90.865385
+ analyte_amplicon  True  19  9.134615
+    analyte_dsDNA  True 167 80.288462
+    analyte_dsDNA False  41 19.711538
+    analyte_ssDNA False 186 89.423077
+    analyte_ssDNA  True  22 10.576923
+One-hot check sensor: columns=['sensor_Binary', 'sensor_DNM']; sum=0: 37; sum=1: 171; sum>1: 0
+One-hot check core: columns=['core_DNAzyme', 'core_G-quadruplex']; sum=0: 0; sum=1: 208; sum>1: 0
+One-hot check analyte: columns=['analyte_amplicon', 'analyte_dsDNA', 'analyte_ssDNA']; sum=0: 0; sum=1: 208; sum>1: 0
+
+REPLICATION, CONFLICTS, AND LEAKAGE-RELEVANT STRUCTURE
+Unique processed feature patterns: 104
+Rows in repeated feature patterns: 135
+Repeated patterns: 31
+Patterns with conflicting labels: 6
+Rows in label-conflicting patterns: 20
+Largest pattern multiplicity: 11
+Raw grouping variable whole_seq: groups=46; groups_n_ge_2=27; largest_group=25
+Raw grouping variable sensor_ref: groups=57; groups_n_ge_2=28; largest_group=24
+Raw grouping variable results_ref: groups=7; groups_n_ge_2=6; largest_group=159
+
+UNIVARIATE ASSOCIATION WITH TARGET (DESCRIPTIVE ONLY; UNADJUSTED P VALUES)
+        predictor          measure  n_used  effect_size      p_value
+     core_DNAzyme        Cramers_V     208     0.441453 1.276514e-10
+core_G-quadruplex        Cramers_V     208     0.441453 1.276514e-10
+ analyte_amplicon        Cramers_V     208     0.245175 2.453306e-04
+     2arm_mod_seq point-biserial r     208     0.222273 1.251773e-03
+    analyte_dsDNA        Cramers_V     208     0.202329 2.078857e-03
+     1arm_mod_seq point-biserial r     171     0.189533 1.303431e-02
+    sensor_Binary        Cramers_V     208     0.174301 6.920427e-03
+   4_1arm_mod_seq point-biserial r      37     0.163411 3.338486e-01
+       sensor_DNM        Cramers_V     208     0.145199 2.049943e-02
+     3arm_mod_seq point-biserial r     112    -0.095320 3.174397e-01
+           temp_C point-biserial r     208    -0.081776 2.402919e-01
+        whole_seq point-biserial r     207     0.073292 2.939405e-01
+    analyte_ssDNA        Cramers_V     208     0.000000 5.842336e-01
+
+NUMERIC DEPENDENCE
+ predictor_1    predictor_2  spearman_rho
+      temp_C   1arm_mod_seq      0.891669
+      temp_C      whole_seq      0.861241
+   whole_seq   1arm_mod_seq      0.814008
+      temp_C   3arm_mod_seq      0.798789
+   whole_seq   2arm_mod_seq      0.744450
+      temp_C   2arm_mod_seq      0.694682
+1arm_mod_seq   2arm_mod_seq      0.692273
+1arm_mod_seq   3arm_mod_seq      0.657004
+   whole_seq   3arm_mod_seq      0.625536
+2arm_mod_seq   3arm_mod_seq      0.544053
+   whole_seq 4_1arm_mod_seq      0.214332
+3arm_mod_seq 4_1arm_mod_seq     -0.160245
+2arm_mod_seq 4_1arm_mod_seq     -0.134965
+
+RAW-TO-PROCESSED AUDIT
+Equal raw/processed row count: True
+Raw columns not present verbatim in processed data:
+type_sensor, type_core, type_analyte, incube_time_H, Na_mM, Mg_mM, analyte_nM, sensor_nM, f_sub_nM, 1arm_nM, 2arm_nM, 3arm_nM, 4arm_nM, ctrl_neg, ctrl_pos, results_ref, sensor_ref
+Processed columns not present verbatim in raw data:
+sensor_Binary, sensor_DNM, core_DNAzyme, core_G-quadruplex, analyte_amplicon, analyte_dsDNA, analyte_ssDNA, class_2
+
+REPORTING NOTES
+Treat missing arm features as structural until the assay design confirms otherwise; do not call them MCAR or impute them by default.

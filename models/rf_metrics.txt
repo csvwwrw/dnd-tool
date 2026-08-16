@@ -1,6 +1,26 @@
-K-Fold Cross-Validation Scores: [0.76470588 0.84848485 0.84848485 0.72727273 0.72727273]
-Mean CV Accuracy: 0.7832
-Standard Deviation: 0.0550
+Repeated Stratified K-Fold Cross-Validation
+Configuration: 5 folds × 10 repeats = 50 MCC scores
+
+Fold MCC Scores: [0.742 0.333 0.564 0.513 0.645 0.485 0.591 0.482 0.5   0.645 0.469 0.564
+ 0.318 0.373 0.5   0.533 0.668 0.653 0.343 0.727 0.614 0.373 0.455 0.535
+ 0.535 0.559 0.289 0.591 0.668 0.535 0.413 0.513 0.645 0.5   0.418 0.492
+ 0.668 0.535 0.577 0.5   0.492 0.455 0.65  0.455 0.401 0.394 0.401 0.373
+ 0.591 0.614]
+
+MCC Stability Summary:
+Mean fold MCC: 0.5178
+Median fold MCC: 0.5129
+Fold MCC SD: 0.1102
+Minimum fold MCC: 0.2887
+Maximum fold MCC: 0.7424
+Fold MCC empirical 95% range: [0.3216, 0.7140]
+
+Repeat-level mean MCC scores: [0.56  0.541 0.445 0.585 0.502 0.528 0.498 0.554 0.49  0.475]
+Mean MCC across repeats: 0.5178
+SD of repeat-level mean MCC: 0.0432
+Repeat-mean MCC range: [0.4447, 0.5849]
+
+MCC: 0.5757575757575758
 
 Final Test Set Accuracy: 0.8571428571428571
 
@@ -16,15 +36,15 @@ weighted avg       0.86      0.86      0.86        42
 
 Feature Importances:
               feature  importance_mean  importance_std
-0            whole_dg         0.033810        0.026121
-1       analyte_dsDNA         0.023333        0.013875
-2       4_1arm_mod_dg         0.020000        0.012919
-3         2arm_mod_dg         0.009048        0.025595
-4       analyte_ssDNA         0.000952        0.010605
+0            whole_dg         0.130407        0.080747
+1       analyte_dsDNA         0.092472        0.049825
+2       4_1arm_mod_dg         0.071136        0.044439
+3         2arm_mod_dg         0.043764        0.092114
+4       analyte_ssDNA         0.006224        0.034685
 5       sensor_Binary         0.000000        0.000000
 6          sensor_DNM         0.000000        0.000000
-7         1arm_mod_dg        -0.005238        0.018001
-8   core_G-quadruplex        -0.016667        0.012822
-9         3arm_mod_dg        -0.018571        0.013711
-10       core_DNAzyme        -0.020952        0.007737
-11   analyte_amplicon        -0.021905        0.006459
+7         1arm_mod_dg        -0.000962        0.054578
+8   core_G-quadruplex        -0.040571        0.030089
+9        core_DNAzyme        -0.050638        0.018699
+10   analyte_amplicon        -0.052939        0.015611
+11        3arm_mod_dg        -0.064044        0.044706

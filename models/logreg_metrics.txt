@@ -1,0 +1,56 @@
+Repeated Stratified K-Fold Cross-Validation
+Configuration: 5 folds × 10 repeats = 50 MCC scores
+
+Fold MCC Scores: [0.604 0.525 0.591 0.513 0.455 0.465 0.455 0.419 0.455 0.577 0.461 0.239
+ 0.455 0.262 0.577 0.751 0.373 0.653 0.455 0.577 0.533 0.433 0.525 0.668
+ 0.455 0.604 0.2   0.577 0.653 0.577 0.356 0.65  0.653 0.577 0.418 0.334
+ 0.513 0.577 0.727 0.5   0.673 0.433 0.734 0.433 0.35  0.385 0.513 0.333
+ 0.653 0.668]
+
+MCC Stability Summary:
+Mean fold MCC: 0.5113
+Median fold MCC: 0.5129
+Fold MCC SD: 0.1297
+Minimum fold MCC: 0.2000
+Maximum fold MCC: 0.7511
+Fold MCC empirical 95% range: [0.2442, 0.7323]
+
+Repeat-level mean MCC scores: [0.537 0.474 0.399 0.562 0.523 0.522 0.531 0.53  0.525 0.51 ]
+Mean MCC across repeats: 0.5113
+SD of repeat-level mean MCC: 0.0453
+Repeat-mean MCC range: [0.3986, 0.5616]
+
+Final Test Set MCC: 0.4855
+
+Final Test Set Accuracy: 0.8333
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.88      0.91      0.90        33
+           1       0.62      0.56      0.59         9
+
+    accuracy                           0.83        42
+   macro avg       0.75      0.73      0.74        42
+weighted avg       0.83      0.83      0.83        42
+
+
+Predicted Success Probabilities:
+[0.0794 0.0105 0.2207 0.1344 0.011  0.8851 0.0794 0.2468 0.0646 0.0343
+ 0.1868 0.0421 0.9045 0.2628 0.2468 0.2657 0.054  0.2905 0.2042 0.054
+ 0.0105 0.0343 0.8335 0.2468 0.083  0.083  0.7067 0.2622 0.2624 0.251
+ 0.0341 0.1962 0.775  0.6616 0.5825 0.011  0.0646 0.0341 0.0105 0.8085
+ 0.2468 0.2236]
+
+Permutation Feature Importances:
+         feature  importance_mean  importance_std
+    core_DNAzyme         0.180425        0.088547
+     1arm_mod_dg         0.150030        0.099028
+   4_1arm_mod_dg         0.107077        0.095724
+        whole_dg         0.028617        0.081640
+      sensor_DNM         0.025033        0.042232
+     2arm_mod_dg         0.000000        0.000000
+     3arm_mod_dg         0.000000        0.000000
+   sensor_Binary         0.000000        0.000000
+   analyte_dsDNA         0.000000        0.000000
+analyte_amplicon        -0.033181        0.049369

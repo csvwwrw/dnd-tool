@@ -23,8 +23,3 @@ Thumbs.db
 # Generated reports
 outputs/
 *.log
-
-# Optional: ignore regenerated models and processed data
-# Uncomment these if models/data should not be versioned:
-# models/*.joblib
-# data/data.csv

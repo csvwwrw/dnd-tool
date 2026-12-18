@@ -1,0 +1,113 @@
+{
+  "mode": "feature-group",
+  "n_samples": 208,
+  "n_features": 12,
+  "n_folds": 104,
+  "class_counts": {
+    "0": 143,
+    "1": 65
+  },
+  "n_unique_feature_patterns": 104,
+  "rows_in_repeated_feature_patterns": 135,
+  "feature_patterns_with_conflicting_labels": 6,
+  "features": [
+    "whole_dg",
+    "1arm_mod_dg",
+    "2arm_mod_dg",
+    "3arm_mod_dg",
+    "4_1arm_mod_dg",
+    "sensor_Binary",
+    "sensor_DNM",
+    "core_DNAzyme",
+    "core_G-quadruplex",
+    "analyte_amplicon",
+    "analyte_dsDNA",
+    "analyte_ssDNA"
+  ],
+  "model_params": {
+    "categorical_features": null,
+    "class_weight": null,
+    "early_stopping": false,
+    "interaction_cst": null,
+    "l2_regularization": 0.0,
+    "learning_rate": 0.1,
+    "loss": "log_loss",
+    "max_bins": 255,
+    "max_depth": null,
+    "max_features": 1.0,
+    "max_iter": 250,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 20,
+    "monotonic_cst": null,
+    "n_iter_no_change": 10,
+    "random_state": 100,
+    "scoring": "loss",
+    "tol": 1e-07,
+    "validation_fraction": 0.1,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "sklearn_version": "1.9.1",
+  "hgb": {
+    "mcc": 0.429374805162278,
+    "accuracy": 0.7692307692307693,
+    "balanced_accuracy": 0.6937062937062937,
+    "precision": 0.6808510638297872,
+    "recall": 0.49230769230769234,
+    "specificity": 0.8951048951048951,
+    "f1": 0.5714285714285714,
+    "roc_auc_pooled_oof": 0.854653039268424,
+    "average_precision_pooled_oof": 0.6949965045121416,
+    "log_loss": 0.6256447955092083,
+    "brier_score": 0.1724234398608613,
+    "tn": 128,
+    "fp": 15,
+    "fn": 33,
+    "tp": 32
+  },
+  "baseline": {
+    "mcc": 0.0,
+    "accuracy": 0.6875,
+    "balanced_accuracy": 0.5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "specificity": 1.0,
+    "f1": 0.0,
+    "roc_auc_pooled_oof": 0.013770844540075284,
+    "average_precision_pooled_oof": 0.25627579204093776,
+    "log_loss": 0.6339138373284997,
+    "brier_score": 0.22036592765865629,
+    "tn": 143,
+    "fp": 0,
+    "fn": 65,
+    "tp": 0
+  },
+  "classification_report": {
+    "0": {
+      "precision": 0.7950310559006211,
+      "recall": 0.8951048951048951,
+      "f1-score": 0.8421052631578947,
+      "support": 143.0
+    },
+    "1": {
+      "precision": 0.6808510638297872,
+      "recall": 0.49230769230769234,
+      "f1-score": 0.5714285714285714,
+      "support": 65.0
+    },
+    "accuracy": 0.7692307692307693,
+    "macro avg": {
+      "precision": 0.7379410598652041,
+      "recall": 0.6937062937062937,
+      "f1-score": 0.706766917293233,
+      "support": 208.0
+    },
+    "weighted avg": {
+      "precision": 0.7593498083784855,
+      "recall": 0.7692307692307693,
+      "f1-score": 0.7575187969924811,
+      "support": 208.0
+    }
+  },
+  "interpretation": "Metrics use pooled out-of-fold predictions. They are not mean per-fold MCC/AUC values. Feature grouping does not guarantee sequence-level independence."
+}
